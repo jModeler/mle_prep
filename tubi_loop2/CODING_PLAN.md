@@ -4,7 +4,9 @@
 AI assistance allowed and graded. You are handed a dataset and build a working
 ML solution, and you critique and improve a baseline.
 
-**Date:** not scheduled. Days below are Day 1..N. Anchor dates once booked.
+**Target:** stage-1 rounds in the week of Mon Feb 1, 2027. Active plan finishes
+Fri Jan 23, with Jan 25 to 31 as buffer. See `SCHEDULE.md` for the dated calendar
+that maps each Day N below to a real date.
 **Daily budget:** 60 to 120 focused minutes.
 
 **Starting assumption:** Python is rusty. The first phase rebuilds raw package

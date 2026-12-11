@@ -7,7 +7,10 @@ type: project
 ## Loop 2 (reopened 2026-12-11) — ACTIVE
 
 Saisandeep is back on the Tubi MLE loop. Fresh prep is in `tubi_loop2/`.
-Interview not yet scheduled, so all plans are date-agnostic (Day 1..N).
+**Target: stage-1 rounds in the week of Mon Feb 1, 2027** (user chose early Feb for
+buffer). Active plan finishes Fri Jan 23, with Jan 25-31 as polish/rest. Prep
+starts Mon Dec 14, 2026; holidays (Dec 23-Jan 1) are deliberately light. The dated
+calendar is `tubi_loop2/SCHEDULE.md`; CODING_PLAN/BD_PLAN keep Day-N detail.
 
 The 6-stage loop: (1) first technical stage = ML Coding + ML Breadth and Depth
 (blocking), (3) Virtual Onsite Part 1 = two technical interviews with engineers,
