@@ -2,8 +2,9 @@
 
 Fresh prep for a second run at the Tubi MLE loop. The first technical stage has
 two blocking rounds: **ML Coding** and **ML Breadth and Depth**, each 60 minutes.
-Interview date is not yet scheduled, so every plan here is written as
-**Day 1..N**. Anchor real dates once the round is booked.
+Target is the week of **Mon Feb 1, 2027**, with the active plan finishing Fri Jan
+23 and Jan 25 to 31 as buffer. `SCHEDULE.md` is the dated calendar; the plan files
+keep the full detail as Day 1..N.
 
 ## The loop (6 stages)
 
@@ -101,7 +102,8 @@ CoderPad will have the packages preinstalled, so in the real round you just
 
 | File | What it is |
 |---|---|
-| `CODING_PLAN.md` | Phased, date-agnostic coding-round plan. No-AI fundamentals first. |
+| `SCHEDULE.md` | Dated master calendar (target week of Feb 1, 2027). Maps each Day N to a real date. |
+| `CODING_PLAN.md` | Phased coding-round plan. No-AI fundamentals first. |
 | `BD_PLAN.md` | Breadth-and-depth plan. Breadth coverage plus four depth tracks. |
 | `CODING_PLAYBOOK.md` | 60-min game plan, EDA checklist, validation checklist, baseline-critique checklist. |
 | `AI_ASSIST_PLAYBOOK.md` | How to use AI as an accelerator and have it score as a strength. |

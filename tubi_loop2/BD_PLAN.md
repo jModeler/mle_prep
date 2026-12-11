@@ -3,7 +3,9 @@
 **Format:** 60 min, verbal only, no coding, with a Tubi MLE or engineer.
 **Breadth:** core ML (classical algorithms, DL fundamentals, model evaluation).
 **Depth:** your area of expertise plus reasoning through complex ML problems.
-**Date:** not scheduled. Days below are Day 1..N.
+**Target:** stage-1 rounds in the week of Mon Feb 1, 2027. See `SCHEDULE.md` for
+the dated calendar that maps each Day N below to a real date (B&D runs in parallel
+with the coding plan).
 **Daily budget:** ~30 to 45 min, in parallel with the coding plan.
 
 ---
