@@ -3,3 +3,4 @@ __pycache__/
 *.pyc
 datasets/sessions.csv
 projects/data/*.csv
+*.joblib

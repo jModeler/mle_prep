@@ -19,9 +19,13 @@ Open-ended: "design the ML system for <Tubi surface>." You lead; they probe. Use
 fixed skeleton so you never freeze, and narrate trade-offs the whole way.
 
 > Hands-on backing: `../projects/` has runnable prototypes for the recommender with
-> cold start, the retrieval-then-ranking funnel, bandit exploration and a calibrated
-> CTR model. Having built them means you can discuss the funnel, cold start, nDCG
-> and calibration from real numbers, not slides. Build them before this round.
+> cold start, the retrieval-then-ranking funnel, bandit exploration, a calibrated
+> CTR model, a from-scratch two-tower deep retriever (numpy and PyTorch) and a
+> full pipeline lifecycle with drift monitoring. Having built them means you can
+> discuss the funnel, cold start, nDCG, two-tower in-batch negatives and
+> deployment from real numbers, not slides. Build them before this round.
+> `../projects/JD_ALIGNMENT.md` maps the Tubi Toronto job description to each
+> artifact and tells you how to lead the depth for that role.
 
 ### The 7-step skeleton
 

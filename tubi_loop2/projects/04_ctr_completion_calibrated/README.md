@@ -57,6 +57,10 @@ top-10% nudge list has ~2.5x the precision of random targeting.
   threshold, not precision alone.
 - For a true CTR model, replace the completion proxy with logged impressions and
   clicks, and watch for position bias in the labels.
+- At 100M+ MAU, monitor calibration per region and per device online, because one
+  global calibration hides regional drift. Recalibrate on a drift trigger or a
+  schedule, and tie the alarm to the business metric the probability feeds (ad
+  revenue or completion), not only offline AUC.
 
 ## Extend it yourself
 
