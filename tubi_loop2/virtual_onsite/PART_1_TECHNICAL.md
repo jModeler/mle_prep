@@ -18,6 +18,11 @@ Prepare all three. The system design framework below is the one to drill hardest
 Open-ended: "design the ML system for <Tubi surface>." You lead; they probe. Use a
 fixed skeleton so you never freeze, and narrate trade-offs the whole way.
 
+> Hands-on backing: `../projects/` has runnable prototypes for the recommender with
+> cold start, the retrieval-then-ranking funnel, bandit exploration and a calibrated
+> CTR model. Having built them means you can discuss the funnel, cold start, nDCG
+> and calibration from real numbers, not slides. Build them before this round.
+
 ### The 7-step skeleton
 
 1. **Clarify and scope (3 to 5 min).** What is the goal, the user surface, the

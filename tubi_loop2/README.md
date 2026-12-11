@@ -112,5 +112,6 @@ CoderPad will have the packages preinstalled, so in the real round you just
 | `baselines/flawed_baseline.py` | A deliberately flawed baseline to critique and fix. |
 | `baselines/flawed_baseline_ANSWERS.md` | The planted flaws, fixes and what to say. Do not read until you have critiqued it yourself. |
 | `mocks/` | Sealed, new-format timed mock prompts. |
+| `projects/` | Onsite-prep build track: runnable Tubi prototypes (recommender with cold start, ranking funnel, bandit exploration, calibrated CTR). |
 | `virtual_onsite/PART_1_TECHNICAL.md` | Onsite Part 1: ML system design framework, Tubi surfaces, code deep-dive prep. |
 | `virtual_onsite/PART_2_RETROSPECTIVE.md` | Onsite Part 2: leadership retrospective, story bank, reference-check note. |
