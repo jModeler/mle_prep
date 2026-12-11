@@ -1,0 +1,4 @@
+# Generated artifacts (regenerate with datasets/make_dataset.py)
+__pycache__/
+*.pyc
+datasets/sessions.csv
