@@ -18,6 +18,13 @@ code, run it, change one thing and predict the effect, then check.
 | `02_ranking` | Rank a candidate set per user | The retrieval-then-ranking funnel, learning to rank, nDCG vs accuracy, the offline-online gap |
 | `03_bandit_exploration` | Surface new titles under uncertainty | Exploration vs exploitation, Thompson sampling, off-policy evaluation, why pure RL is rare |
 | `04_ctr_completion_calibrated` | Probability for a product decision | Imbalance, PR-AUC, probability calibration, threshold selection for a budget |
+| `05_two_tower_dl` | Deep-learning retrieval at catalog scale | Two-tower towers, in-batch negatives, the logit scale, ANN serving, TensorFlow/PyTorch, multi-region |
+| `06_pipeline_lifecycle` | The full-stack ML pipeline the JD asks for | Extract, feature, train, test, package, serve, monitor (PSI drift, retrain trigger) |
+
+`eval_utils.py` adds the statistics the JD names: a bootstrap confidence interval
+on a metric and a paired bootstrap test between two models. It is wired into
+projects 05 and 06. `JD_ALIGNMENT.md` maps the Tubi Toronto job description to the
+exact artifact that demonstrates each line, and how to frame depth for that role.
 
 ## Shared data
 
@@ -40,13 +47,23 @@ Generate the shared data once, then run each project:
     uv run --with numpy --with pandas --with scikit-learn python projects/02_ranking/ranking.py
     uv run --with numpy --with pandas --with scikit-learn python projects/03_bandit_exploration/bandit_exploration.py
     uv run --with numpy --with pandas --with scikit-learn python projects/04_ctr_completion_calibrated/ctr_calibrated.py
+    uv run --with numpy --with pandas --with scikit-learn python projects/05_two_tower_dl/two_tower_numpy.py
+    uv run --with numpy --with pandas --with scikit-learn python projects/06_pipeline_lifecycle/pipeline_lifecycle.py
+    uv run --with numpy python projects/eval_utils.py
 
 Each script prints a short result and ends with "all checks passed".
 
+The PyTorch twin of the two-tower (`05_two_tower_dl/two_tower_torch.py`) needs the
+torch wheel, a large first-time download:
+
+    uv run --with torch --with numpy --with pandas --with scikit-learn python projects/05_two_tower_dl/two_tower_torch.py
+
 ## What stays design-only
 
-Raw video and audio understanding needs a GPU and models we cannot run here, so it
-is a design-discussion topic, not code. Project 01 shows the practical stand-in:
+Deep-learning retrieval itself is buildable here: project 05 runs a two-tower model
+in both numpy and PyTorch on CPU. What stays design-only is raw video and audio
+content understanding, which needs a GPU and large multimodal models we cannot run
+here. Project 01 shows the practical stand-in:
 title embeddings from co-watch and from metadata. In the interview, explain how a
 multimodal content encoder would replace the metadata proxy and give a brand-new
 title a usable vector on ingest, before anyone watches it. Large-scale ANN serving,

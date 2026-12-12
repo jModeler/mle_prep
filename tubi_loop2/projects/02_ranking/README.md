@@ -58,6 +58,10 @@ Representative result at K=10: popularity ranker nDCG ~0.35, GBDT ranker nDCG
   Confirm with an online test (A/B or interleaving).
 - Serve with a latency budget: feature fetch, a fixed candidate count, and a model
   small enough to score that count in a few milliseconds.
+- At 100M+ users and a global catalog the ranker runs per request, so cap the
+  candidate count and keep the model small. Monitor nDCG and the business metric
+  (watch time, completion) per region, and gate every launch on an online test
+  because the offline-online gap is the main risk.
 
 ## Extend it yourself
 

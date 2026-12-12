@@ -73,6 +73,12 @@ title structure, not only a popularity head.
   collaborative methods need (see project 03).
 - Serve with a candidate-generation then ranking funnel, cache per-user shelves,
   and refresh on a schedule plus on strong session signals.
+- Global scale (100M+ users, the largest catalog in the industry): taste and
+  catalog differ by region, so evaluate Recall per region and shard retrieval by
+  region where catalogs diverge. A new region launch is a cold-start problem at the
+  region level, seeded by metadata recommendations and forced exploration. Monitor
+  Recall and the business metric per region and alarm on a drop, not only in
+  aggregate.
 
 ## Extend it yourself
 

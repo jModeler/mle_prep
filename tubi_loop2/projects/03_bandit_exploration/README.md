@@ -66,6 +66,10 @@ estimator is unbiased when propensities are known.
   before an A/B test.
 - Add a graduation rule: once a new title has enough plays, hand it back to the
   main ranker (project 02).
+- At the catalog scale this JD describes, new titles arrive constantly, so run
+  exploration as a small per-shelf budget across the whole new-title inflow and per
+  region. Monitor the exploration cost against the business metric so exploration
+  never hurts engagement, and tune the budget from that tradeoff.
 
 ## Extend it yourself
 
