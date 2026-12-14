@@ -4,3 +4,4 @@ __pycache__/
 datasets/sessions.csv
 projects/data/*.csv
 *.joblib
+.ipynb_checkpoints/
