@@ -8,14 +8,16 @@ stays a real test.
 
 Each `day_NN_<topic>.ipynb` has:
 1. A preamble cell. Run it once; it builds the seeded data for that day.
-2. A "Spaced recall" section (from Day 2 on): 2 to 3 quick questions from earlier
-   days, then a "Today" section with the new material.
+2. A "Spaced recall" section (from Day 2 on): 3 to 4 quick questions from earlier
+   days, then a "Today" section of about 10 to 12 new questions (Day 10 is a larger
+   cumulative capstone).
 3. Per question: a prompt, an empty cell where you write your answer, and a check
    cell that prints PASS or FAIL.
 
 The check validates by property or by a known value. It does not show the method,
-so you have to recall it. Open the matching `solutions/day_NN_<topic>_solutions.ipynb`
-only after you attempt.
+so you have to recall it. Selection questions assert the exact length and sorted
+contents, so a replace-style or wrong-length answer cannot slip through. Open the
+matching `solutions/day_NN_<topic>_solutions.ipynb` only after you attempt.
 
 ## The daily routine (about 10 minutes)
 
