@@ -4,6 +4,14 @@ Active-recall self-tests for the package-fluency days, Day 1 to Day 10. One quiz
 per day, with the answers in a separate `solutions/` notebook so the attempt
 stays a real test.
 
+Three folders, three roles:
+- `day_NN_<topic>.ipynb` : the blank template. It stays empty so you can re-drill it.
+- `attempts/day_NN_<topic>.ipynb` : your completed copy, committed so your work is kept.
+- `solutions/day_NN_<topic>_solutions.ipynb` : the reference answers.
+
+When you finish a day, save your worked notebook into `attempts/` (see
+`attempts/README.md`). Do not fill in the template; keep it blank for the next pass.
+
 ## How a quiz works
 
 Each `day_NN_<topic>.ipynb` has:
@@ -48,8 +56,9 @@ and scikit-learn.
 ## Regenerating
 
 The notebooks are built by `make_quizzes.py`, which also self-verifies that every
-check passes against its reference solution before writing. To change or add
-questions, edit the question bank in that file and rerun:
+check passes against its reference solution before writing. It writes only the
+templates and `solutions/`, so your `attempts/` are safe across regeneration. To
+change or add questions, edit the question bank in that file and rerun:
 
 ```
 uv run --with nbformat --with numpy --with pandas --with scikit-learn \
