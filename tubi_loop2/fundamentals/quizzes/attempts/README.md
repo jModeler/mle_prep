@@ -4,6 +4,10 @@ Your worked copies of the daily quizzes live here, one per day
 (`day_NN_<topic>.ipynb`). This keeps the quiz templates in the parent folder
 BLANK, so you can re-drill them for spaced repetition.
 
+A repeat pass on the same day is saved alongside the first with an `_attemptN`
+suffix, for example `day_04_pandas_ii_attempt2.ipynb`. The first attempt keeps
+the plain name. This way each pass is kept and you can compare them.
+
 Three folders, three roles:
 - `../day_NN_<topic>.ipynb` : the blank template. Stays empty. You re-drill it.
 - `attempts/day_NN_<topic>.ipynb` : your completed copy. Committed, so your work is kept.
